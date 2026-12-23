@@ -1,20 +1,66 @@
-# Portafolio web — John Villa
+# Página web — John Villa
 
-Sitio web personal de portafolio, disponible en español e inglés.
+Documento del proyecto · Portafolio personal
 
->  **Estado:** en etapa de diseño.
+| Versión | Fecha | Descripción |
+|---|---|---|
+| 0.1 | 22/12/2026 | Primera versión: descripción, objetivo, requerimientos y flujo del sitio. |
+| 0.2 | 22/12/2026 | Se agrega público objetivo, sitio bilingüe, pie de página, correo como red y CV en PDF. |
+| 0.3 | 22/12/2026 | El documento pasa de Word a Markdown. |
+
+## Índice
+
+1. [Descripción general](#1-descripción-general)
+2. [Objetivo](#2-objetivo)
+3. [Público objetivo](#3-público-objetivo)
+4. [Requerimientos](#4-requerimientos)
+5. [Flujo del sitio](#5-flujo-del-sitio)
+6. [Descripción de cada página](#6-descripción-de-cada-página)
 
 ---
 
-## Descripción general
+## 1. Descripción general
 
 Una página web donde pueda mostrar los proyectos en los que he trabajado y datos sobre mí. Cualquier persona que la visite tendrá acceso a mis redes (GitHub, LinkedIn, Instagram y correo electrónico) y podrá descargar mi CV en PDF desde la página. El sitio estará disponible en español e inglés.
 
-## Objetivo
+## 2. Objetivo
 
 Que cualquier persona que visite la página entienda quién soy y qué proyectos he hecho, así como los detalles específicos de cada uno, y que tenga acceso a mis redes sociales y a mi CV.
 
-## Flujo del sitio
+## 3. Público objetivo
+
+La página está dirigida principalmente a las siguientes personas:
+
+- **Reclutadores y áreas de recursos humanos:** buscan saber rápidamente quién soy, qué sé hacer y acceder a mi CV.
+- **Líderes técnicos y empresas de tecnología:** buscan revisar mis proyectos, las tecnologías que uso y mi código en GitHub.
+- **Compañeros, profesores y posibles colaboradores:** buscan conocer mi trabajo y una forma de contactarme.
+- **Visitantes que no hablan español:** buscan la misma información en inglés.
+
+## 4. Requerimientos
+
+### 4.1 Funcionales
+
+- Mostrar los proyectos y sus detalles.
+- Incluir enlaces a mis redes: GitHub, LinkedIn, Instagram y correo electrónico.
+- Permitir ver el CV en la página y descargarlo en formato PDF.
+- Mostrar todo el contenido en español e inglés, con un selector para cambiar de idioma.
+- Incluir en todas las páginas un pie de página con todas mis redes y mi correo.
+
+### 4.2 No funcionales
+
+- Diseño responsive (se adapta a celular, tableta y computadora).
+- Carga rápida.
+- Accesible y con buen contraste.
+- Compatible con los navegadores principales.
+
+### 4.3 Fuera de alcance
+
+- Registro de usuarios.
+- Inicio de sesión (login).
+- Base de datos.
+- Backend.
+
+## 5. Flujo del sitio
 
 ```mermaid
 flowchart LR
@@ -25,38 +71,43 @@ flowchart LR
     Home -.-> Redes(["Redes: GitHub · LinkedIn · Instagram · Correo"])
 ```
 
-| Página | Contenido principal |
-|---|---|
-| **Home** | Breve descripción sobre mí, foto, enlaces a redes, botones para ver y descargar el CV y lista de proyectos |
-| **Sobre mí** | Foto y descripción detallada (biografía, fotos, etc.) |
-| **CV** | Visualización del CV y botón para descargarlo en PDF |
-| **Descripción de proyecto** | Descripción detallada, fotos, tecnologías, problema que resuelve, enlace a GitHub y documentación |
-| **Pie de página** (en todas) | Enlaces a todas mis redes y mi correo |
+*Figura 1. Mapa del sitio. La línea punteada indica enlaces externos.*
 
-La línea punteada indica **enlaces externos**: las redes abren fuera del sitio.
+## 6. Descripción de cada página
 
-## Estructura del proyecto
+### 6.1 Home
 
-> Estructura propuesta. Se ajustará cuando se definan las tecnologías.
+Página principal del sitio. Deberá mostrar:
 
-```
-portafolio/
-├── docs/                         # documentación del proyecto
-│   ├── PROYECTO.md               # documento del proyecto
-│   └── img/                      # capturas del diseño y diagramas
-├── public/                       # archivos que se sirven tal cual
-│   ├── cv/
-│   │   ├── cv-john-villa-es.pdf
-│   │   └── cv-john-villa-en.pdf
-│   ├── docs-proyectos/           # documentación descargable de cada proyecto
-│   └── favicon.svg
-├── .gitignore
-├── LICENSE
-├── package.json
-└── README.md
-```
+- Breve descripción sobre mí.
+- Foto mía.
+- Botones de enlace a mis redes (GitHub, LinkedIn, Instagram y correo).
+- Botón para descargar mi CV en PDF.
+- Botón para ver mi CV sin necesidad de descargarlo.
+- Proyectos en los que he trabajado, con una breve descripción.
 
-## Documentación
+### 6.2 Sobre mí
 
-El documento completo del proyecto (público objetivo, requerimientos y descripción de cada página) está en [`docs/PROYECTO.md`](./docs/PROYECTO.md).
+- Foto mía.
+- Descripción detallada sobre mí: biografía, fotos, etc.
 
+### 6.3 CV
+
+- Visualización de mi CV.
+- Botón para descargar mi CV en PDF.
+
+### 6.4 Descripción de proyecto
+
+Cada proyecto tendrá su propia página de descripción, con lo siguiente:
+
+- Descripción detallada del proyecto.
+- Fotos del proyecto.
+- Descripción de las tecnologías usadas.
+- Qué problema resuelve.
+- Enlace al proyecto en GitHub.
+- Botón para descargar la documentación del proyecto.
+
+### 6.5 Pie de página (en todas las páginas)
+
+- Enlaces a todas mis redes: GitHub, LinkedIn e Instagram.
+- Mi correo electrónico.
