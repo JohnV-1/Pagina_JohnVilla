@@ -30,7 +30,7 @@ Soy estudiante en el Instituto Tecnológico de Ciudad Guzmán (ITCG). Me apasion
 ## Mis Proyectos
 ### Pagina Web Personal 
 Una página web donde pueda mostrar los proyectos en los que he trabajado y datos sobre mí. 
-* **Tecnologías:** HTML, CSS, Bootstrap, Node.js, Express.
+* **Tecnologías:** Por definir
 * [Ver repositorio en GitHub](https://github.com/JohnV-1)
 ### App Musica
 Una aplicacion de musica donde puedes reproducir musica, hacer playlist, etc.
