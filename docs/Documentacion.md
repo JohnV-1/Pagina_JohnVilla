@@ -111,3 +111,5 @@ Cada proyecto tendrá su propia página de descripción, con lo siguiente:
 
 - Enlaces a todas mis redes: GitHub, LinkedIn e Instagram.
 - Mi correo electrónico.
+## 7. Contenido
+Los textos de cada página, en español e inglés, están en [contenido_es.md](./contenido_es.md).
