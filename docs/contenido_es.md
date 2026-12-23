@@ -6,6 +6,7 @@ Home
 Sobre mi
 CV
 Proyectos
+EN/ES
 - Iconos de mis redes sociales
 ---
 [Foto de perfil - John]
