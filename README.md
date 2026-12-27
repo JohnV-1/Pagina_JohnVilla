@@ -40,20 +40,10 @@ La línea punteada indica **enlaces externos**: las redes abren fuera del sitio.
 > Estructura propuesta. Se ajustará cuando se definan las tecnologías.
 
 ```
-paginaWeb/
-├── docs/                         # documentación del proyecto
-│   ├── Pagina_Web_John_Villa.docx
-│   ├── Pagina_Web_John_Villa.pdf
-│   └── img/                      # capturas del diseño y diagramas
-├── public/                       # archivos que se sirven tal cual
-│   ├── cv/
-│   │   ├── cv-john-villa-es.pdf
-│   │   └── cv-john-villa-en.pdf
-│   ├── docs-proyectos/           # documentación descargable de cada proyecto
-
-├── .gitignore
+Pagina_JohnVilla/
+├── docs/
+│   └── Documentacion.md    # documento del proyecto
 ├── LICENSE
-├── package.json
 └── README.md
 ```
 
