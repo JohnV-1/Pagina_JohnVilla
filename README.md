@@ -2,10 +2,6 @@
 
 Sitio web personal de portafolio, disponible en español e inglés.
 
->  **Estado:** en etapa de diseño.
-
----
-
 ## Descripción general
 
 Una página web donde pueda mostrar los proyectos en los que he trabajado y datos sobre mí. Cualquier persona que la visite tendrá acceso a mis redes (GitHub, LinkedIn, Instagram y correo electrónico) y podrá descargar mi CV en PDF desde la página. El sitio estará disponible en español e inglés.
@@ -37,12 +33,11 @@ La línea punteada indica **enlaces externos**: las redes abren fuera del sitio.
 
 ## Estructura del proyecto
 
-> Estructura propuesta. Se ajustará cuando se definan las tecnologías.
-
 ```
 Pagina_JohnVilla/
+├──imagenes/                          # imagenes usadas en el proyecto
 ├── docs/
-│   └── Documentacion.md    # documento del proyecto
+│   └── Pagina_Web_John_Villa.docx    # documentacion del proyecto del proyecto
 ├── LICENSE
 └── README.md
 ```
