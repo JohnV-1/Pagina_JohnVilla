@@ -46,7 +46,3 @@ Pagina_JohnVilla/
 ├── LICENSE
 └── README.md
 ```
-
-## Documentación
-
-El documento completo del proyecto (público objetivo, requerimientos y descripción de cada página) está en [`docs/`](./docs/).

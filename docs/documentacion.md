@@ -113,3 +113,5 @@ Cada proyecto tendrá su propia página de descripción, con lo siguiente:
 - Mi correo electrónico.
 ## 7. Contenido
 Los textos de cada página, en español e inglés, están en [contenido_es.md](./contenido_es.md).
+## 8.Diseño Figma
+https://www.figma.com/proto/qaTbLrXZfizYnchbOcPYAc/Pagina-Web_01?node-id=0-1&t=qUjD4UQoUdW1V8y9-1
